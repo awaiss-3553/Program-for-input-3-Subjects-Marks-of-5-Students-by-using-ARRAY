@@ -1,0 +1,1 @@
+# Program-for-input-3-Subjects-Marks-of-5-Students-by-using-ARRAY
